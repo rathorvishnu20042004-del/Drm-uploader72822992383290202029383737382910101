@@ -1,0 +1,9 @@
+pyrogram
+tgcrypto
+python-dotenv
+pymongo
+motor
+aiohttp
+requests
+yt-dlp
+Pillow
